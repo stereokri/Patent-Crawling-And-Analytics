@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+ 
+# Virtual environments
+.venv/
+venv/
+env/
+ 
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+ 
+# OS
+.DS_Store
+Thumbs.db
+ 
+# Project-specific: ignore large scraped data but keep the toy playground
+playground/*/
+!playground/2015/
+!playground/2016/
+ 
+# Plots output
+*.png
+*.pdf
